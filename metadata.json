@@ -1,0 +1,7 @@
+{
+  "name": "DreamWeaver Kids",
+  "description": "An interactive storytelling app for kids, enabling them to create, listen to, and color their own magical adventures using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
